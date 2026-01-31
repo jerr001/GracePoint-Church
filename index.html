@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GracePoint Church — Welcome</title>
+    <meta
+      name="description"
+      content="A modern church website template built with HTML, CSS, and JavaScript."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a class="logo" href="#top">
+          <span class="logo__mark">G</span>
+          <span class="logo__text">GracePoint</span>
+        </a>
+
+        <nav class="nav" id="nav">
+          <a href="#about" class="nav__link">About</a>
+          <a href="#services" class="nav__link">Services</a>
+          <a href="#ministries" class="nav__link">Ministries</a>
+          <a href="#events" class="nav__link">Events</a>
+          <a href="#sermons" class="nav__link">Sermons</a>
+          <a href="#contact" class="nav__link">Contact</a>
+          <a href="#give" class="nav__btn">Give</a>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="pill">Sundays • 8:00am & 10:30am • Lagos</p>
+          <h1 class="hero__title">
+            A place to grow in faith, family, and purpose.
+          </h1>
+          <p class="hero__subtitle">
+            Join us this Sunday for worship, the Word, and community. Everyone
+            is welcome.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#services">Plan a Visit</a>
+            <a class="btn btn--ghost" href="#sermons">Watch Sermons</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <h3>10+</h3>
+              <p>Ministry Units</p>
+            </div>
+            <div class="stat">
+              <h3>Weekly</h3>
+              <p>Prayer & Bible Study</p>
+            </div>
+            <div class="stat">
+              <h3>Live</h3>
+              <p>Online Service Stream</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card reveal">
+          <div class="card">
+            <h3>Service Times</h3>
+            <ul class="list">
+              <li><span>Sunday Celebration</span> <strong>8:00am</strong></li>
+              <li><span>Sunday Celebration</span> <strong>10:30am</strong></li>
+              <li><span>Midweek Service</span> <strong>Wed 6:00pm</strong></li>
+              <li><span>Prayer Meeting</span> <strong>Fri 6:00pm</strong></li>
+            </ul>
+            <a class="btn btn--primary btn--full" href="#contact"
+              >Get Directions</a
+            >
+            <p class="hint">📍 12, Collins Street, LASU Road, Lagos</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__bg"></div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container grid-2">
+        <div class="reveal">
+          <h2>We exist to help people know Jesus and live His purpose.</h2>
+          <p class="muted">
+            GracePoint is a growing family of believers passionate about
+            worship, discipleship, and community impact. Whether you’re new to
+            faith or looking for a church home, you belong here.
+          </p>
+
+          <div class="feature-row">
+            <div class="feature">
+              <div class="feature__icon">✨</div>
+              <div>
+                <h4>Spirit-led Worship</h4>
+                <p class="muted">
+                  A heartfelt atmosphere of praise and presence.
+                </p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">📖</div>
+              <div>
+                <h4>Bible-centered Teaching</h4>
+                <p class="muted">
+                  Practical messages for daily life and growth.
+                </p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">🤝</div>
+              <div>
+                <h4>Community & Care</h4>
+                <p class="muted">
+                  Small groups, support, and meaningful relationships.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-card reveal">
+          <div class="card card--soft">
+            <h3>Our Vision</h3>
+            <p class="muted">
+              Raising disciples who influence culture with Christ.
+            </p>
+            <hr class="divider" />
+            <h3>Our Mission</h3>
+            <p class="muted">Worship • Word • Witness • Works of love.</p>
+
+            <div class="badge-row">
+              <span class="badge">Family Church</span>
+              <span class="badge">Youth Friendly</span>
+              <span class="badge">Online & Onsite</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Plan a visit -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Plan a Visit</h2>
+          <p class="muted">Everything you need to know before you come.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="card reveal">
+            <h3>What to Expect</h3>
+            <p class="muted">
+              A warm welcome, engaging worship, and a Bible-based message.
+            </p>
+            <ul class="checklist">
+              <li>Friendly greeters</li>
+              <li>Great music</li>
+              <li>Prayer & altar ministry</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Kids & Teens</h3>
+            <p class="muted">
+              Safe, fun, and Bible-centered classes for every age group.
+            </p>
+            <ul class="checklist">
+              <li>Check-in system</li>
+              <li>Age-based classes</li>
+              <li>Trained teachers</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Location</h3>
+            <p class="muted">Easy access with parking and clear directions.</p>
+            <div class="mini-map">
+              <div class="mini-map__box">Map Placeholder</div>
+              <p class="hint">Replace with Google Maps embed when deploying.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ministries -->
+    <section class="section" id="ministries">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Ministries</h2>
+          <p class="muted">Find a place to serve, grow, and belong.</p>
+        </div>
+
+        <div class="cards-4">
+          <article class="card reveal">
+            <h3>Men</h3>
+            <p class="muted">Brotherhood, growth, responsibility.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Women</h3>
+            <p class="muted">Faith, family, leadership.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Youth</h3>
+            <p class="muted">Identity, purpose, excellence.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Outreach</h3>
+            <p class="muted">Evangelism & community impact.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section class="section section--alt" id="events">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Upcoming Events</h2>
+          <p class="muted">Stay connected with what’s happening.</p>
+        </div>
+
+        <div class="events reveal" id="eventsList">
+          <!-- JS will render events here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Sermons -->
+    <section class="section" id="sermons">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Latest Sermons</h2>
+          <p class="muted">Watch, listen, and share.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="card reveal">
+            <p class="pill pill--dark">New</p>
+            <h3>Faith That Works</h3>
+            <p class="muted">
+              A practical teaching on walking out your faith daily.
+            </p>
+            <a class="link" href="#">Watch on YouTube →</a>
+          </article>
+
+          <article class="card reveal">
+            <h3>Prayer & Power</h3>
+            <p class="muted">Building a strong prayer life with consistency.</p>
+            <a class="link" href="#">Listen on Spotify →</a>
+          </article>
+
+          <article class="card reveal">
+            <h3>Purpose & Calling</h3>
+            <p class="muted">How to align your gifts with God’s plan.</p>
+            <a class="link" href="#">Watch on Facebook →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Give -->
+    <section class="section give" id="give">
+      <div class="container give__inner reveal">
+        <div>
+          <h2>Support the work</h2>
+          <p class="muted">
+            Your giving helps us reach more people, serve communities, and
+            expand the ministry.
+          </p>
+        </div>
+        <div class="give__actions">
+          <a class="btn btn--primary" href="#">Give Online</a>
+          <a class="btn btn--ghost" href="#contact">Talk to Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonies -->
+    <section class="section section--alt" id="testimonies">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Testimonies</h2>
+          <p class="muted">Stories of God’s goodness in our community.</p>
+        </div>
+
+        <div class="testimonial reveal">
+          <p class="testimonial__text" id="testimonyText">
+            “I found family here and my faith has grown stronger week by week.”
+          </p>
+          <p class="testimonial__name" id="testimonyName">— Ada, Lagos</p>
+
+          <div class="testimonial__controls">
+            <button class="btn btn--ghost" id="prevTestimony">Prev</button>
+            <button class="btn btn--primary" id="nextTestimony">Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container grid-2">
+        <div class="reveal">
+          <h2>Contact us</h2>
+          <p class="muted">Need prayer, counseling, or more info? Reach out.</p>
+
+          <div class="contact-cards">
+            <div class="card card--soft">
+              <h4>Phone</h4>
+              <p class="muted">+234 800 000 0000</p>
+            </div>
+            <div class="card card--soft">
+              <h4>Email</h4>
+              <p class="muted">hello@gracepoint.org</p>
+            </div>
+            <div class="card card--soft">
+              <h4>Address</h4>
+              <p class="muted">12 Example Street, Ikeja, Lagos</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="card reveal" id="contactForm">
+          <h3>Send a message</h3>
+          <label class="field">
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input
+              type="email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="How can we help?"
+              required
+            ></textarea>
+          </label>
+          <button class="btn btn--primary btn--full" type="submit">Send</button>
+          <p class="hint" id="formHint"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <div class="logo logo--footer">
+            <span class="logo__mark">G</span>
+            <span class="logo__text">GracePoint</span>
+          </div>
+          <p class="muted">
+            © <span id="year"></span> GracePoint Church. All rights reserved.
+          </p>
+        </div>
+
+        <div class="footer__links">
+          <a href="#about">About</a>
+          <a href="#events">Events</a>
+          <a href="#give">Give</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <a class="to-top" href="#top" id="toTop" aria-label="Back to top">↑</a>
+
+    <script src="app.js"></script>
+  </body>
+</html>
